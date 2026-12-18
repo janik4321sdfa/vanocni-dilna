@@ -6,12 +6,19 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
-
+        
         List<string> Darky = new List<string>();
-        Darky.Add("autíčko");
-        Darky.Add("Flétna");
-        Darky.Add("Uhlí");
-        Console.WriteLine("Ježíšek nadělil : ");
+        string UserInput;
+        do
+        {
+            Console.WriteLine("Ježíšek nadělí : ");
+            UserInput = Console.ReadLine();
+            Darky.Add(UserInput);
+        } while (UserInput != "");
 
+        for (int i = 0; i < Darky.Count; i++)
+        {
+            Console.WriteLine(Darky[i]);
+        }
     }
 }
