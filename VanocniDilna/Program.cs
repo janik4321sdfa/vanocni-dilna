@@ -1,4 +1,6 @@
-﻿namespace VanocniDilna;
+﻿using System.Xml;
+
+namespace VanocniDilna;
 
 class Program
 {
@@ -13,12 +15,15 @@ class Program
         {
             Console.WriteLine("Ježíšek nadělí : ");
             UserInput = Console.ReadLine();
-            Darky.Add(UserInput);
+            if (UserInput != "")
+            {
+                Darky.Add(UserInput); 
+            }
         } while (UserInput != "");
 
         for (int i = 0; i < Darky.Count; i++)
         {
-            Console.WriteLine(Darky[i]);
+            Console.WriteLine($"[{i+1}] {Darky[i]}");
         }
     }
 }
